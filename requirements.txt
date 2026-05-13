@@ -1,0 +1,11 @@
+pandas
+numpy
+yfinance
+pandas-datareader
+simfin
+statsmodels
+scipy
+matplotlib
+seaborn
+streamlit
+python-dotenv
